@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Splitly</string>
+    <string name="app_subtitle">Fair splits, instant WhatsApp copy</string>
+    <string name="cd_reset_bill">Reset bill</string>
+    <string name="cd_currency_selector">Change currency</string>
+    <string name="cd_decrease_friends">Decrease number of friends</string>
+    <string name="cd_increase_friends">Increase number of friends</string>
+    <string name="cd_share_summary">Share bill summary</string>
+    <string name="cd_copy_whatsapp">Copy bill summary for WhatsApp</string>
+    <string name="cd_hero_background">Decorative emerald wave banner</string>
+    <string name="cd_toggle_preview">Toggle WhatsApp message preview</string>
+
+    <string name="hero_per_person_label">EACH PERSON OWES</string>
+    <string name="hero_empty_hint">Enter a bill total below to split</string>
+    <string name="hero_subtotal">Subtotal</string>
+    <string name="hero_extra">Extra</string>
+    <string name="hero_grand_total">Total</string>
+    <string name="hero_paid_count">%1$d of %2$d paid</string>
+    <string name="hero_collected">Collected: %1$s</string>
+    <string name="hero_remaining">Remaining: %1$s</string>
+    <string name="hero_rounding_note_one">1 friend gets +1 minor unit so the sum matches exactly</string>
+    <string name="hero_rounding_note_many">First %1$d friends get +1 minor unit so the sum matches exactly</string>
+
+    <string name="section_bill_details">Bill details</string>
+    <string name="label_bill_title">Bill name (optional)</string>
+    <string name="placeholder_bill_title">e.g. Friday Dinner</string>
+    <string name="label_total_bill">Total bill amount</string>
+    <string name="placeholder_amount">0.00</string>
+    <string name="label_num_friends">Number of friends</string>
+    <string name="label_extra_charge">Extra charge (optional)</string>
+    <string name="extra_mode_amount">Flat %1$s</string>
+    <string name="extra_mode_percent">Percent %%</string>
+    <string name="extra_hint_amount">Tip, tax, delivery or service fee</string>
+    <string name="extra_hint_percent">Applied as a percentage of the bill</string>
+
+    <string name="section_friends">Friends &amp; payment status</string>
+    <string name="action_mark_all_paid">Mark all paid</string>
+    <string name="action_mark_all_unpaid">Mark all unpaid</string>
+    <string name="action_add_friend">Add friend</string>
+    <string name="action_remove_friend">Remove friend</string>
+    <string name="placeholder_friend_name">Friend %1$d</string>
+    <string name="status_paid">Paid</string>
+    <string name="status_unpaid">Unpaid</string>
+    <string name="badge_rounding_plus">+%1$s</string>
+    <string name="cd_mark_paid">Mark %1$s as paid</string>
+    <string name="cd_mark_unpaid">Mark %1$s as unpaid</string>
+
+    <string name="preview_whatsapp_title">WhatsApp message preview</string>
+    <string name="preview_whatsapp_subtitle">Ready to paste into your group chat</string>
+    <string name="btn_copy_whatsapp">Copy for WhatsApp</string>
+    <string name="btn_copied_whatsapp">Copied!</string>
+    <string name="snackbar_copied">Copied! Ready to paste into WhatsApp</string>
+    <string name="snackbar_reset">Bill cleared</string>
+    <string name="action_undo">Undo</string>
+    <string name="share_chooser_title">Share bill split via…</string>
+    <string name="friends_empty_note">All cleared — add a total to track who has paid.</string>
+</resources>

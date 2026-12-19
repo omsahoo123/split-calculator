@@ -1,0 +1,6 @@
+{
+  "name": "Splitly",
+  "description": "Single-page bill splitter with exact cent-accurate shares, friend names, paid/unpaid tracking, and one-tap WhatsApp copy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
